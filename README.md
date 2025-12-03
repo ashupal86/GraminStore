@@ -183,8 +183,8 @@ After running the database population:
 |------|-------|----------|-------------|
 | Admin | admin@graminstore.com | admin123 | Full system access |
 | Test Merchant | test@example.com | Merchant123 | Pre-configured merchant |
-| Merchants | [generated] | merchant123 | Random merchants |
-| Users | [generated] | user123 | Random users |
+| Merchants | test@example.com | Merchant123 | Random merchants |
+| Users | user@example.com | User123 | Random users |
 
 ## 🔧 Development
 
