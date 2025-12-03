@@ -58,6 +58,8 @@ export interface RegisterMerchantRequest {
   zip_code?: string;
   country?: string;
   business_type?: string;
+  lat?:string;
+  long?:string;
 }
 
 // Form validation types

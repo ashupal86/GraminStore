@@ -22,6 +22,9 @@ class Merchant(BaseModel):
     zip_code = Column(String(100), nullable=True)
     country = Column(String(100), nullable=True)
     business_type = Column(String(100), nullable=True)
+
+    lat=Column(String(20),nullable=True)
+    long=Column(String(20),nullable=True)
     
     # Relationships
     guest_users = relationship("GuestUser", back_populates="merchant", cascade="all, delete-orphan", lazy="select")
@@ -30,5 +33,8 @@ class Merchant(BaseModel):
     inventory_transactions = relationship("InventoryTransaction", back_populates="merchant", cascade="all, delete-orphan", lazy="select")
     orders = relationship("Order", back_populates="merchant", cascade="all, delete-orphan", lazy="select")
     
+
+   
+
     def __repr__(self):
         return f"<Merchant(id={self.id}, name='{self.name}', email='{self.email}')>"

@@ -46,7 +46,9 @@ class Settings(BaseSettings):
         "https://graminstore.vercel.app",
         "https://graminstore.vercel.app/",
         "https://graminstore.devinit.in",
-        "https://graminstore.devinit.in/"
+        "https://graminstore.devinit.in/",
+        "https://overscrupulous-psychiatrically-suzi.ngrok-free.dev/",
+        "https://overscrupulous-psychiatrically-suzi.ngrok-free.dev"
     ]
     
     class Config:

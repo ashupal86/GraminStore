@@ -2,9 +2,19 @@ import { useState, useEffect } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { useAuth } from '../../contexts/AuthContext';
+import {useGeolocation} from "react-use";
 import type { FormErrors, UserType, RegisterUserRequest, RegisterMerchantRequest } from '../../types/auth';
 
+
+
+
+
+
 const RegisterPage = () => {
+
+  const geo = useGeolocation(); 
+
+
   const { type } = useParams<{ type: string }>();
   const userType = type as UserType;
   const navigate = useNavigate();
@@ -144,6 +154,9 @@ const RegisterPage = () => {
           zip_code: formData.zip_code || undefined,
           country: formData.country || undefined,
           business_type: formData.business_type || undefined,
+          lat:geo.latitude || undefined,
+          long:geo.longitude || undefined,
+
         };
         await register(merchantData, userType);
       }

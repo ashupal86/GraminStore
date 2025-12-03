@@ -36,6 +36,20 @@ services:
       - ./backend:/app
     command: uvicorn app.main:app --host 0.0.0.0 --port 8001 --reload
 
+
+  frontend:
+    build: ./frontend
+    container_name: graminstore_frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    networks:
+      - graminstore_network
+    volumes:
+      - ./frontend:/app
+
+
 volumes:
   postgres_data:
 
